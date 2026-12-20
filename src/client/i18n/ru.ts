@@ -763,4 +763,6 @@ export const ru: TaskboardDict = {
   'detail.deliv.execution': 'Выполнение {id}',
   'detail.deliv.history': 'Отчёты о предыдущих выполнениях',
   'detail.deliv.copyFailed': 'Не удалось скопировать. Выделите путь к файлу и скопируйте вручную.',
+  "integrate.superKanban.title": "Задачи Super Kanban",
+  "integrate.superKanban.open": "Открыть в Super Kanban: {title}",
 }

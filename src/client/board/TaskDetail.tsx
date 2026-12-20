@@ -19,6 +19,7 @@ import { useT, type Translate } from '../i18n/runtime.ts'
 import { IMAGE_ACCEPT, acceptedImageFiles, imageAlt, imageMarkdown, insertImageMarkdown } from '../image-insert.ts'
 import { dependenciesEnabled, dependencyState, referencingTasks } from '../../shared/dependencies.ts'
 import { useSessionJump } from './useSessionJump.tsx'
+import { SuperKanbanLink } from '../super-kanban-link.tsx'
 
 /** Statuses a user may move this task to, per the state machine. */
 function moveTargets(task: TaskRecord): TaskRecord['status'][] {
@@ -749,6 +750,7 @@ export function TaskDetail({ task, controller, now }: { task: TaskRecord; contro
 
   return (
     <div className="dsh-atb-detail" data-urgency={task.urgency}>
+      <SuperKanbanLink task={task} />
       <div className="dsh-atb-detail-head">
         <div className="dsh-atb-detail-titlewrap">
           <div className="dsh-atb-detail-titlebar">

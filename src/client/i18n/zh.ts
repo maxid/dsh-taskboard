@@ -762,6 +762,8 @@ export const zh = {
   "detail.deliv.execution": "执行 {id}",
   "detail.deliv.history": "历史执行报告",
   "detail.deliv.copyFailed": "复制失败，请选中文件路径手动复制。",
+  "integrate.superKanban.title": "Super Kanban 任务",
+  "integrate.superKanban.open": "在 Super Kanban 查看：{title}",
 } as const
 
 /** The dictionary shape en.ts must match key-for-key. */

@@ -760,4 +760,6 @@ export const en: TaskboardDict = {
   "detail.deliv.execution": "Execution {id}",
   "detail.deliv.history": "Previous execution reports",
   "detail.deliv.copyFailed": "Copy failed. Select the file path and copy it manually.",
+  "integrate.superKanban.title": "Super Kanban tasks",
+  "integrate.superKanban.open": "Open in Super Kanban: {title}",
 }

@@ -275,6 +275,21 @@ export function apply(ctx: ClientContextFace): void {
 
     controller.start()
     const disposers: Array<() => void> = []
+    if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+      // INT-102: Super Kanban dispatches this when its drawer links here.
+      // Selecting the panel is best-effort; the layout service is optional.
+      const focusTask = (event: Event): void => {
+        const id = (event as CustomEvent).detail?.id
+        if (typeof id !== 'string' || id.length === 0) return
+        try {
+          const layout = ctx.get?.('layout') as { selectPanel?: (panelId: string | null) => void } | undefined
+          layout?.selectPanel?.('dsh-taskboard')
+        } catch { /* layout service unavailable */ }
+        controller.select(id)
+      }
+      window.addEventListener('dsh-taskboard:focus-task', focusTask)
+      disposers.push(() => window.removeEventListener('dsh-taskboard:focus-task', focusTask))
+    }
     try {
       // The host owns panel registration and visibility.
       disposers.push(mountBoardPanel(ctx, controller))

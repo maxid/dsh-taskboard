@@ -1,5 +1,10 @@
 # 更新日志 / Changelog
 
+### Unreleased — 2026-12-20
+
+- **INT-102 整合（过渡）**：任务详情显示共享来源会话的 Super Kanban 卡片只读链接（点击切换面板并选中任务）；只读获取 `/super-kanban/api/state`，无匹配/失败时不显示链接。新增中/英/俄文案。
+- **English**：Task details show read-only links to Super Kanban cards that share the same DSH session (click switches panel and selects the task). The lookup reads `/super-kanban/api/state` read-only and hides the link when there is no match or the request fails.
+
 ### 0.10.6 — 2026-12-18
 
 - **归档会话时同步归档任务**：在 DSH 中归档会话或批量归档工作区会话时，当前关联该会话且处于待验收、已完成或已取消的任务自动归档。待验收任务视为验收通过，已取消任务不计为验收；已验收的归档任务满足依赖并计入完成统计。待规划、待办和进行中任务保持原状态，恢复会话不会恢复任务（[#125](https://github.com/cloader/dsh-taskboard/pull/125)）。感谢 [@cxymrzero](https://github.com/cxymrzero) 的贡献。
