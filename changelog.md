@@ -4,6 +4,7 @@
 
 - **INT-102 整合（过渡）**：任务详情显示共享来源会话的 Super Kanban 卡片只读链接（点击切换面板并选中任务）；只读获取 `/super-kanban/api/state`，无匹配/失败时不显示链接。新增中/英/俄文案。
 - **English**：Task details show read-only links to Super Kanban cards that share the same DSH session (click switches panel and selects the task). The lookup reads `/super-kanban/api/state` read-only and hides the link when there is no match or the request fails.
+- **过渡期共存说明（M1）**：https://github.com/maxid/dsh-kanban-master/blob/main/docs/COEXISTENCE.md
 
 ### 0.10.6 — 2026-12-18
 
